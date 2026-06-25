@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maxwell Ezeh-ibeabuchi | Frontend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <div class="container">
+      <div class="nav-inner">
+        <a href="#hero" class="nav-logo">M<span>.</span>E</a>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="container">
+      <div class="hero-inner">
+
+        <!-- Left: text content -->
+        <div class="hero-content">
+          <div class="hero-eyebrow">Frontend Developer</div>
+          <h1 class="hero-name">Maxwell<br /><span>Ezeh-ibeabuchi</span></h1>
+          <p class="hero-tagline">Turning Ideas into Interfaces</p>
+          <p class="hero-intro">
+            I build interfaces from a deeper understanding of web tools and technologies — which means
+            I can take a design or a raw idea and turn it into something functional, beautiful, and maintainable.
+          </p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">View My Work</a>
+            <a href="#contact" class="btn btn-outline">Get In Touch</a>
+          </div>
+        </div>
+
+        <!-- Right: profile image placeholder -->
+        <img class="hero-image" src="./ProfilePic.webp"/>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section section--alt">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="section-label">About Me</p>
+          <h2 class="section-title">Who I Am</h2>
+          <p>
+            I'm a second-year Computer Science student at the Federal University of Technology
+            Owerri (FUTO), teaching myself frontend development independently.
+          </p>
+          <p>
+            I love generative art as a hobby — I once built a 3D renderer from scratch using the
+            Canvas 2D API just to understand how it worked. That same curiosity drives how I
+            approach web development: I'd rather understand why something works than just make it work.
+          </p>
+          <p>
+            I recently concluded Lumi, a perfume e-commerce store built with React, TypeScript,
+            and Tailwind. When I'm not coding, I'm usually going deep on some technical concept
+            that caught my attention — whether it's how browsers render pages, how cloud
+            infrastructure is designed, or how the tools I use every day actually work under the hood.
+          </p>
+        </div>
+
+        <!-- Decorative info card -->
+        <div class="about-card">
+          <div class="about-stat">
+            <span class="about-stat-value">10+</span>
+            <span class="about-stat-label">Shipped Projects</span>
+          </div>
+          <div class="about-divider"></div>
+          <div class="about-stat">
+            <span class="about-stat-value">2nd</span>
+            <span class="about-stat-label">Year CS Student, FUTO</span>
+          </div>
+          <div class="about-divider"></div>
+          <div class="about-stat">
+            <span class="about-stat-value">React</span>
+            <span class="about-stat-label">Primary Stack</span>
+          </div>
+          <div class="about-divider"></div>
+          <div class="about-stat">
+            <span class="about-stat-value">&#x221E;</span>
+            <span class="about-stat-label">Curiosity Level</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section">
+    <div class="container">
+      <p class="section-label">What I Work With</p>
+      <h2 class="section-title">Skills</h2>
+      <p class="section-subtitle">
+        Tools and technologies I've built real projects with.
+      </p>
+      <div class="skills-grid">
+        <span class="skill-badge"><span class="skill-dot"></span>HTML &amp; CSS</span>
+        <span class="skill-badge"><span class="skill-dot"></span>JavaScript</span>
+        <span class="skill-badge"><span class="skill-dot"></span>React</span>
+        <span class="skill-badge"><span class="skill-dot"></span>TypeScript</span>
+        <span class="skill-badge"><span class="skill-dot"></span>Tailwind CSS</span>
+        <span class="skill-badge"><span class="skill-dot"></span>Git &amp; GitHub</span>
+        <span class="skill-badge"><span class="skill-dot"></span>Bash / Shell Scripting</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section section--alt">
+    <div class="container">
+      <p class="section-label">What I've Built</p>
+      <h2 class="section-title">Projects</h2>
+      <p class="section-subtitle">
+        A selection of real work — each one built to solve a problem or explore an idea.
+      </p>
+      <div class="projects-grid">
+
+        <!-- Lumi -->
+        <div class="project-card">
+          <div class="project-icon">🛍️</div>
+          <h3 class="project-title">Lumi</h3>
+          <p class="project-desc">
+            A perfume e-commerce store built with React, TypeScript, and Tailwind CSS.
+            Features a full cart system, slug-based product routing, and image carousels.
+          </p>
+          <div class="project-footer">
+            <a href="https://lumi-stores.vercel.app" target="_blank" rel="noopener" class="project-link">
+              View Project ↗
+            </a>
+            <a href="https://github.com/Maxigucci/lumi_stores" target="_blank" rel="noopener" class="project-link">
+              GitHub ↗
+            </a>
+          </div>
+        </div>
+
+        <!-- PlanarSpace -->
+        <div class="project-card">
+          <div class="project-icon">🎨</div>
+          <h3 class="project-title">PlanarSpace</h3>
+          <p class="project-desc">
+            A generative art piece rendered entirely with the Canvas 2D API, no libraries, no WebGL.
+            Colored circles trace a 3D inward spiral path inside an open box, with fluctuating
+            heights that give the illusion of depth on a flat canvas.
+          </p>
+          <div class="project-footer">
+            <a href="https://maxigucci.github.io/planarspace/" target="_blank" rel="noopener" class="project-link">
+              View Project ↗
+            </a>
+            <a href="https://github.com/Maxigucci/planarspace" target="_blank" rel="noopener" class="project-link">
+              GitHub ↗
+            </a>
+          </div>
+        </div>
+
+        <!-- Tic Tac Toe -->
+        <div class="project-card">
+          <div class="project-icon">🎮</div>
+          <h3 class="project-title">Tic Tac Toe</h3>
+          <p class="project-desc">
+            A classic Tic Tac Toe game where you play against the computer. The entire game
+            logic, including the computer opponent, is written in vanilla JavaScript with no
+            AI libraries or engines.
+          </p>
+          <div class="project-footer">
+            <a href="https://maxigucci.github.io/tictactoe2/" target="_blank" rel="noopener" class="project-link">
+              View Project ↗
+            </a>
+            <a href="https://github.com/Maxigucci/tictactoe2" target="_blank" rel="noopener" class="project-link">
+              GitHub ↗
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <div class="container">
+      <p class="section-label">Let's Talk</p>
+      <h2 class="section-title">Get In Touch</h2>
+      <div class="contact-grid">
+
+        <!-- Contact info -->
+        <div class="contact-info">
+          <div class="contact-detail">
+            <span class="contact-detail-label">Email</span>
+            <span class="contact-detail-value">
+              <a href="mailto:maxwelleibeabuchi@gmail.com">maxwelleibeabuchi@gmail.com</a>
+            </span>
+          </div>
+          <div class="contact-detail">
+            <span class="contact-detail-label">Socials</span>
+            <div class="social-links">
+              <a href="https://github.com/Maxigucci" target="_blank" rel="noopener" class="social-link">GitHub</a>
+              <a href="https://www.linkedin.com/in/maxwell-ezeh-ibeabuchi-a991aa24a" target="_blank" rel="noopener" class="social-link">LinkedIn</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact form -->
+        <div class="contact-form">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Your name" />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="your@email.com" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" placeholder="What's on your mind?"></textarea>
+          </div>
+          <button class="btn btn-primary" style="align-self: flex-start;">Send Message</button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <span class="footer-logo">M<span>.</span>E</span>
+        <span class="footer-copy">© 2026 Maxwell Ezeh-ibeabuchi. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS: Mobile nav toggle -->
+  <script>
+    const toggle = document.getElementById('navToggle');
+    const links = document.getElementById('navLinks');
+
+    toggle.addEventListener('click', () => {
+      links.classList.toggle('open');
+    });
+
+    // Close nav when a link is clicked
+    links.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => links.classList.remove('open'));
+    });
+  </script>
+
+</body>
+</html>
